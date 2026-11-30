@@ -1,12 +1,12 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: exam-portal-svc
+  name: nginx-svc
   namespace: default
 spec:
   type: ClusterIP
   selector:
-    app: exam-portal
+    app: nginx
   ports:
     - name: http
       port: 80

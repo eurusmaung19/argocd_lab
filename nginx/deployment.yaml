@@ -1,23 +1,23 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: exam-portal
+  name: nginx
   namespace: default
   labels:
-    app: exam-portal
+    app: nginx
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: exam-portal
+      app: nginx
   template:
     metadata:
       labels:
-        app: exam-portal
+        app: nginx
     spec:
       containers:
-        - name: exam-portal
-          image: eurusmaung/exam-portal-v2:v2.0
+        - name: nginx
+          image: nginx:stable-alpine3.24-perl
           ports:
             - containerPort: 80
           resources:
