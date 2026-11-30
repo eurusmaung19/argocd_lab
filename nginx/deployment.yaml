@@ -4,7 +4,7 @@ metadata:
   name: exam-portal
   namespace: default
   labels:
-    app: nginx
+    app: exam-portal:wq
 spec:
   replicas: 2
   selector:
@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: exam-portal
-          image: eurusmaung/funny-js:v0.1
+          image: eurusmaung/exam-portal-v2:v2.0
           ports:
             - containerPort: 80
           resources:
