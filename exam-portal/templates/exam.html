@@ -1,0 +1,177 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="exam-head">
+  <div>
+    <b>{{ candidate }}</b>
+    <small>{{ exam.title }} · {{ exam.level }} · Exam ID: {{ exam_id }}</small>
+  </div>
+  <div id="timer" class="timer">{{ "%02d:00"|format(minutes) }}</div>
+</div>
+
+<div class="progress-wrap"><div id="progress"></div></div>
+
+<form id="examForm">
+{% for q in questions %}
+{% set question_index = loop.index0 %}
+<section class="question {% if loop.index != 1 %}hidden{% endif %}" data-index="{{ question_index }}">
+  <div class="qtop">
+    <span>Question {{ loop.index }} / {{ questions|length }}</span>
+    <span>{{ q.cat }}</span>
+  </div>
+  <h2>{{ q.q }}</h2>
+
+  <div class="options">
+  {% for option in q.o %}
+    <label class="option">
+      <input type="radio" name="q{{ question_index }}" value="{{ loop.index0 }}">
+      <span>{{ "ABCD"[loop.index0] }}. {{ option }}</span>
+    </label>
+  {% endfor %}
+  </div>
+</section>
+{% endfor %}
+
+<div class="nav-buttons">
+  <button type="button" id="prev" class="secondary">← Previous</button>
+  <button type="button" id="next">Next →</button>
+  <button type="button" id="submit" class="danger">Submit Exam</button>
+</div>
+</form>
+
+<div id="navigator" class="navigator"></div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const total = {{ questions|length }};
+  const limit = {{ minutes }} * 60;
+
+  let current = 0;
+  let remaining = limit;
+  let submitted = false;
+
+  const sections = [...document.querySelectorAll(".question")];
+  const answers = {};
+
+  const prevButton = document.getElementById("prev");
+  const nextButton = document.getElementById("next");
+  const submitButton = document.getElementById("submit");
+  const progress = document.getElementById("progress");
+  const timer = document.getElementById("timer");
+  const navigator = document.getElementById("navigator");
+
+  function show(n) {
+    current = Math.max(0, Math.min(total - 1, n));
+
+    sections.forEach((section, i) => {
+      section.classList.toggle("hidden", i !== current);
+    });
+
+    prevButton.disabled = current === 0;
+    nextButton.style.display = current === total - 1 ? "none" : "inline-block";
+    progress.style.width = ((current + 1) / total * 100) + "%";
+    renderNav();
+  }
+
+  function saveCurrent() {
+    const selected = document.querySelector('input[name="q' + current + '"]:checked');
+    if (selected) answers[current] = selected.value;
+  }
+
+  function restoreCurrent() {
+    const value = answers[current];
+    if (value !== undefined) {
+      const input = document.querySelector(
+        'input[name="q' + current + '"][value="' + value + '"]'
+      );
+      if (input) input.checked = true;
+    }
+  }
+
+  function renderNav() {
+    navigator.innerHTML = "";
+    for (let i = 0; i < total; i++) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = i + 1;
+      button.className =
+        (i === current ? "active " : "") +
+        (answers[i] !== undefined ? "answered" : "");
+      button.onclick = function () {
+        saveCurrent();
+        show(i);
+        restoreCurrent();
+      };
+      navigator.appendChild(button);
+    }
+  }
+
+  nextButton.onclick = function () {
+    saveCurrent();
+    show(current + 1);
+    restoreCurrent();
+  };
+
+  prevButton.onclick = function () {
+    saveCurrent();
+    show(current - 1);
+    restoreCurrent();
+  };
+
+  submitButton.onclick = function () {
+    submitExam(false);
+  };
+
+  function submitExam(auto) {
+    if (submitted) return;
+
+    saveCurrent();
+
+    if (!auto && !confirm("Submit your exam now?")) return;
+
+    submitted = true;
+
+    fetch("/submit", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({answers: answers})
+    })
+    .then(function (response) {
+      if (!response.ok) throw new Error("Submit failed: HTTP " + response.status);
+      return response.json();
+    })
+    .then(function (result) {
+      window.location.href = result.redirect;
+    })
+    .catch(function (error) {
+      console.error(error);
+      submitted = false;
+      alert("Unable to submit the exam. Please try again.");
+    });
+  }
+
+  function tick() {
+    const m = Math.floor(remaining / 60);
+    const s = remaining % 60;
+
+    timer.textContent =
+      String(m).padStart(2, "0") + ":" +
+      String(s).padStart(2, "0");
+
+    if (remaining <= 60) timer.classList.add("urgent");
+
+    if (remaining <= 0) {
+      submitExam(true);
+      return;
+    }
+
+    remaining--;
+  }
+
+  show(0);
+  tick();
+  setInterval(tick, 1000);
+});
+</script>
+{% endblock %}

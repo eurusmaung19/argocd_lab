@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="hero">
+  <h1>Choose Your Exam</h1>
+  <p>Enter the candidate name and select one exam.</p>
+</div>
+
+{% if request.args.get("error") %}
+<div class="alert">{{ request.args.get("error") }}</div>
+{% endif %}
+
+<form method="post" action="/start" class="start-form">
+  <label for="candidate">Candidate Name</label>
+  <input id="candidate" name="candidate" type="text" placeholder="Enter candidate name" required maxlength="100" autofocus>
+
+  <h2>Select Exam</h2>
+  <div class="exam-grid">
+    {% for key, e in exams.items() %}
+    <label class="exam-card">
+      <input type="radio" name="exam" value="{{ key }}" {% if loop.first %}checked{% endif %}>
+      <div class="card-body">
+        <div class="exam-icon">
+          {% if key == "docker" %}🐳{% elif key == "linux" %}🐧{% elif key == "networking" %}🌐{% elif key == "frontend" %}⚛️{% else %}📚{% endif %}
+        </div>
+        <h3>{{ e.title }}</h3>
+        <p>{{ e.level }}</p>
+        <div class="meta">{{ e.question_count }} Questions · {{ e.minutes }} Minutes</div>
+      </div>
+    </label>
+    {% endfor %}
+  </div>
+
+  <button class="primary start-button" type="submit">Start Selected Exam →</button>
+</form>
+{% endblock %}

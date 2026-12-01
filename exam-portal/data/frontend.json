@@ -1,0 +1,662 @@
+[
+  {
+    "q": "Which HTML tag is used to define an internal style sheet?",
+    "o": ["<css>", "<script>", "<style>", "<link>"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "What is the correct HTML element for inserting a line break?",
+    "o": ["<break>", "<lb>", "<br>", "<hr>"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML tag is used to create a hyperlink?",
+    "o": ["<link>", "<a>", "<href>", "<url>"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML attribute specifies an image URL?",
+    "o": ["href", "src", "alt", "link"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML tag is used to create an unordered list?",
+    "o": ["<ol>", "<li>", "<ul>", "<list>"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML tag defines the largest heading?",
+    "o": ["<heading>", "<h6>", "<h1>", "<head>"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which attribute provides alternative text for an image?",
+    "o": ["title", "alt", "name", "description"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML element is used to display a paragraph?",
+    "o": ["<para>", "<p>", "<text>", "<paragraph>"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which tag is used to create a table row?",
+    "o": ["<td>", "<th>", "<tr>", "<table-row>"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML attribute makes an input field mandatory?",
+    "o": ["validate", "required", "mandatory", "checked"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which input type is used for email addresses?",
+    "o": ["text", "mail", "email", "address"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML tag is used to create a dropdown list?",
+    "o": ["<input>", "<dropdown>", "<select>", "<option-list>"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which tag defines an individual option in a dropdown?",
+    "o": ["<item>", "<option>", "<select>", "<li>"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML element is used to play video files?",
+    "o": ["<media>", "<movie>", "<video>", "<play>"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML tag is used to play audio files?",
+    "o": ["<sound>", "<audio>", "<music>", "<mp3>"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "What does the HTML5 doctype declaration look like?",
+    "o": ["<!DOCTYPE html>", "<doctype>", "<html5>", "<!HTML>"],
+    "a": 0,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML element contains metadata?",
+    "o": ["<body>", "<footer>", "<head>", "<main>"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which tag is used to define important text?",
+    "o": ["<b>", "<strong>", "<i>", "<small>"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML element is used for a checkbox?",
+    "o": ["<input type='check'>", "<input type='checkbox'>", "<check>", "<checkbox>"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which attribute opens a link in a new tab?",
+    "o": ["target='_blank'", "newtab='true'", "open='new'", "tab='new'"],
+    "a": 0,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which semantic HTML element represents the main content?",
+    "o": ["<section>", "<main>", "<content>", "<body>"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML element defines navigation links?",
+    "o": ["<navigate>", "<navigation>", "<nav>", "<menu-link>"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which attribute uniquely identifies an HTML element?",
+    "o": ["class", "style", "id", "name"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML element is used to embed JavaScript?",
+    "o": ["<javascript>", "<js>", "<script>", "<code>"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which attribute specifies the language of an HTML document?",
+    "o": ["language", "lang", "type", "locale"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which tag is used to create a horizontal thematic break?",
+    "o": ["<br>", "<line>", "<hr>", "<break>"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML element groups related form controls?",
+    "o": ["<group>", "<fieldset>", "<formgroup>", "<section>"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which tag provides a caption for a figure?",
+    "o": ["<caption>", "<figcaption>", "<description>", "<label>"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which attribute defines a placeholder in an input field?",
+    "o": ["value", "hint", "placeholder", "label"],
+    "a": 2,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which HTML element is used to define a footer?",
+    "o": ["<bottom>", "<footer>", "<end>", "<section>"],
+    "a": 1,
+    "cat": "HTML"
+  },
+  {
+    "q": "Which CSS property changes the text color?",
+    "o": ["font-color", "text-color", "color", "background-color"],
+    "a": 2,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property changes the background color?",
+    "o": ["background-color", "color", "bg", "background-style"],
+    "a": 0,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS selector targets an element by ID?",
+    "o": [".", "#", "*", "&"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS selector targets elements by class?",
+    "o": ["#", ".", "*", ":"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property controls text size?",
+    "o": ["font-style", "text-size", "font-size", "size"],
+    "a": 2,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property makes text bold?",
+    "o": ["font-weight", "text-bold", "font-style", "text-weight"],
+    "a": 0,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property adds space inside an element's border?",
+    "o": ["margin", "padding", "spacing", "gap"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property adds space outside an element's border?",
+    "o": ["padding", "border", "margin", "gap"],
+    "a": 2,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property rounds the corners of an element?",
+    "o": ["border-style", "border-radius", "corner-radius", "radius"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property controls an element's width?",
+    "o": ["size", "width", "max-size", "length"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS display value enables Flexbox?",
+    "o": ["display: block", "display: flex", "display: grid", "display: inline"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property aligns flex items horizontally along the main axis?",
+    "o": ["align-items", "justify-content", "text-align", "vertical-align"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property aligns flex items along the cross axis?",
+    "o": ["justify-content", "align-items", "float", "position"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property creates a grid layout?",
+    "o": ["display: flex", "display: table", "display: grid", "display: block"],
+    "a": 2,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property controls the stacking order of positioned elements?",
+    "o": ["position", "z-index", "order", "layer"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property changes the mouse cursor?",
+    "o": ["mouse", "pointer", "cursor", "hover"],
+    "a": 2,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which pseudo-class applies styles when an element is hovered?",
+    "o": [":active", ":focus", ":hover", ":visited"],
+    "a": 2,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property controls the transparency of an element?",
+    "o": ["visibility", "opacity", "transparent", "alpha"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property controls how content overflows its container?",
+    "o": ["overflow", "display", "position", "content"],
+    "a": 0,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS unit is relative to the root element's font size?",
+    "o": ["px", "em", "rem", "%"],
+    "a": 2,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property is used to create shadows around an element?",
+    "o": ["text-shadow", "box-shadow", "element-shadow", "shadow"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property changes the font family?",
+    "o": ["font-family", "font-style", "font-type", "text-family"],
+    "a": 0,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which position value keeps an element fixed relative to the viewport?",
+    "o": ["absolute", "relative", "fixed", "static"],
+    "a": 2,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property controls the space between flex or grid items?",
+    "o": ["padding", "gap", "margin-top", "spacing"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which at-rule is used for responsive design?",
+    "o": ["@responsive", "@media", "@screen", "@device"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "What does box-sizing: border-box do?",
+    "o": ["Removes padding", "Includes padding and border in width and height", "Removes border", "Adds margin"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property controls the speed of a transition?",
+    "o": ["animation-speed", "transition-duration", "transform-time", "delay"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property rotates an element?",
+    "o": ["position", "transform", "transition", "rotate-text"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which pseudo-element inserts content before an element's content?",
+    "o": [":before", "::before", ":first", "::start"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property prevents text from wrapping?",
+    "o": ["white-space: nowrap", "text-wrap: wrap", "overflow: wrap", "word-break: normal"],
+    "a": 0,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property is used to set the maximum width of an element?",
+    "o": ["width-max", "max-width", "min-width", "width-limit"],
+    "a": 1,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which CSS property specifies the space between lines of text?",
+    "o": ["letter-spacing", "word-spacing", "line-height", "text-indent"],
+    "a": 2,
+    "cat": "CSS"
+  },
+  {
+    "q": "Which keyword declares a block-scoped variable that can be reassigned?",
+    "o": ["var", "let", "const", "static"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which keyword declares a variable that cannot be reassigned?",
+    "o": ["var", "let", "const", "define"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which operator checks both value and type equality?",
+    "o": ["==", "=", "===", "!="],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What is the result of typeof 'Hello'?",
+    "o": ["number", "string", "boolean", "object"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What is the result of 10 % 3?",
+    "o": ["1", "3", "0", "2"],
+    "a": 0,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which statement is used to execute code conditionally?",
+    "o": ["for", "if", "function", "return"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which loop is commonly used when the number of iterations is known?",
+    "o": ["if", "while", "for", "switch"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which keyword stops a loop immediately?",
+    "o": ["stop", "exit", "break", "continue"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which keyword skips the current loop iteration?",
+    "o": ["break", "continue", "skip", "return"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What is the output of 2 + '3'?",
+    "o": ["5", "23", "6", "Error"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which array method adds an element to the end?",
+    "o": ["pop()", "shift()", "push()", "unshift()"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which array method removes the last element?",
+    "o": ["push()", "pop()", "shift()", "slice()"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which array method removes the first element?",
+    "o": ["shift()", "pop()", "unshift()", "splice()"],
+    "a": 0,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which array method adds an element to the beginning?",
+    "o": ["push()", "pop()", "shift()", "unshift()"],
+    "a": 3,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What does map() return?",
+    "o": ["A single value", "A new transformed array", "A boolean", "An object only"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What does filter() do?",
+    "o": ["Sorts an array", "Removes all duplicates", "Returns elements matching a condition", "Changes the original array"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What does reduce() commonly return?",
+    "o": ["A new array only", "A single accumulated value", "A boolean only", "A string only"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which method checks whether at least one array element passes a condition?",
+    "o": ["every()", "some()", "find()", "map()"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which method checks whether all array elements pass a condition?",
+    "o": ["some()", "filter()", "every()", "find()"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which method returns the first element matching a condition?",
+    "o": ["filter()", "find()", "map()", "reduce()"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What is the output of [1, 2, 3].map(x => x * 2)?",
+    "o": ["[1, 2, 3]", "[2, 4, 6]", "[3, 4, 5]", "[1, 4, 9]"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What is the output of [1, 2, 3, 4].filter(x => x > 2)?",
+    "o": ["[1, 2]", "[2, 3]", "[3, 4]", "[4]"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What is the output of [1, 2, 3].reduce((a, b) => a + b, 0)?",
+    "o": ["5", "6", "7", "123"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "How do you access the name property of an object?",
+    "o": ["object->name", "object.name", "object[name]", "Both object.name and object['name']"],
+    "a": 3,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which syntax creates an empty object?",
+    "o": ["[]", "{}", "()", "new Array()"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which syntax creates an empty array?",
+    "o": ["{}", "()", "[]", "new Object()"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which loop is specifically designed to iterate over iterable values such as array elements?",
+    "o": ["for...in", "for...of", "while...in", "switch"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What does for...in iterate over in an object?",
+    "o": ["Property values", "Property keys", "Array elements only", "Functions only"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which function syntax is an arrow function?",
+    "o": ["function => {}", "() => {}", "func() -> {}", "arrow() {}"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What does the return keyword do inside a function?",
+    "o": ["Repeats the function", "Stops the program", "Returns a value from the function", "Declares a variable"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What is a parameter in a function?",
+    "o": ["A value passed when calling a function", "A variable listed in the function definition", "A loop condition", "An object property"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What is an argument in a function call?",
+    "o": ["A function name", "A value passed to the function", "A return type", "A variable declaration"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What is the output of Boolean(0)?",
+    "o": ["true", "false", "0", "undefined"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which value represents an intentional absence of a value?",
+    "o": ["undefined", "null", "NaN", "false"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What is the result of typeof null?",
+    "o": ["null", "undefined", "object", "boolean"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which method converts a JSON string into a JavaScript object?",
+    "o": ["JSON.stringify()", "JSON.parse()", "JSON.convert()", "JSON.object()"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which method converts a JavaScript object into a JSON string?",
+    "o": ["JSON.parse()", "JSON.stringify()", "JSON.toObject()", "JSON.encodeObject()"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What does the spread operator look like?",
+    "o": ["..", "...", "***", "=>"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which operator provides a fallback only when the left side is null or undefined?",
+    "o": ["||", "&&", "??", "!="],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What does the optional chaining operator ?. help prevent?",
+    "o": ["Syntax errors", "Errors when accessing properties on null or undefined", "Infinite loops", "Type conversion"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which method selects an HTML element by its ID?",
+    "o": ["querySelectorAll()", "getElementById()", "getElementsByClassName()", "createElement()"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which method attaches an event listener to an HTML element?",
+    "o": ["onEvent()", "addEventListener()", "attach()", "listen()"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which event occurs when a user clicks an element?",
+    "o": ["change", "submit", "click", "load"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which keyword handles errors in JavaScript?",
+    "o": ["if...else", "try...catch", "for...in", "switch...case"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which keyword creates a Promise that can wait for asynchronous work?",
+    "o": ["async", "await", "new Promise()", "setTimeout"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which keyword is used to declare an asynchronous function?",
+    "o": ["await", "async", "promise", "defer"],
+    "a": 1,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "Which keyword waits for a Promise result inside an async function?",
+    "o": ["wait", "async", "await", "then"],
+    "a": 2,
+    "cat": "JavaScript"
+  },
+  {
+    "q": "What does Array.isArray([]) return?",
+    "o": ["false", "true", "undefined", "null"],
+    "a": 1,
+    "cat": "JavaScript"
+  }
+]

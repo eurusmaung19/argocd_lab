@@ -1,0 +1,882 @@
+[
+  {
+    "q": "Which command displays the current working directory?",
+    "o": [
+      "pwd",
+      "cd",
+      "ls",
+      "where"
+    ],
+    "a": 0,
+    "cat": "Basic Commands"
+  },
+  {
+    "q": "Which command lists files and directories in the current directory?",
+    "o": [
+      "show",
+      "ls",
+      "dirlist",
+      "files"
+    ],
+    "a": 1,
+    "cat": "Basic Commands"
+  },
+  {
+    "q": "Which command changes the current directory?",
+    "o": [
+      "move",
+      "chdir",
+      "cd",
+      "goto"
+    ],
+    "a": 2,
+    "cat": "Basic Commands"
+  },
+  {
+    "q": "Which command displays the contents of a text file directly in the terminal?",
+    "o": [
+      "open",
+      "show",
+      "view",
+      "cat"
+    ],
+    "a": 3,
+    "cat": "Basic Commands"
+  },
+  {
+    "q": "Which command creates a new empty file?",
+    "o": [
+      "touch",
+      "makefile",
+      "new",
+      "create"
+    ],
+    "a": 0,
+    "cat": "Files"
+  },
+  {
+    "q": "Which command is normally used to copy a file?",
+    "o": [
+      "mv",
+      "cp",
+      "copyfile",
+      "clone"
+    ],
+    "a": 1,
+    "cat": "Files"
+  },
+  {
+    "q": "Which command moves or renames a file?",
+    "o": [
+      "rename",
+      "cp",
+      "mv",
+      "transfer"
+    ],
+    "a": 2,
+    "cat": "Files"
+  },
+  {
+    "q": "Which command removes a file?",
+    "o": [
+      "delete",
+      "erase",
+      "remove",
+      "rm"
+    ],
+    "a": 3,
+    "cat": "Files"
+  },
+  {
+    "q": "Which command creates a new directory?",
+    "o": [
+      "mkdir",
+      "makedir",
+      "newdir",
+      "directory"
+    ],
+    "a": 0,
+    "cat": "Directories"
+  },
+  {
+    "q": "Which command removes an empty directory?",
+    "o": [
+      "rm",
+      "rmdir",
+      "deldir",
+      "removedir"
+    ],
+    "a": 1,
+    "cat": "Directories"
+  },
+  {
+    "q": "Which option allows rm to remove a directory and its contents recursively?",
+    "o": [
+      "-a",
+      "-d",
+      "-r",
+      "-p"
+    ],
+    "a": 2,
+    "cat": "Files"
+  },
+  {
+    "q": "Which command shows hidden files when listing a directory?",
+    "o": [
+      "ls -h",
+      "ls -l",
+      "ls -s",
+      "ls -a"
+    ],
+    "a": 3,
+    "cat": "Basic Commands"
+  },
+  {
+    "q": "Which command provides a long-format listing that includes permissions and ownership?",
+    "o": [
+      "ls -l",
+      "ls -a",
+      "ls -h",
+      "ls -s"
+    ],
+    "a": 0,
+    "cat": "Files"
+  },
+  {
+    "q": "In the permission string -rwxr-xr--, what does the first character '-' represent?",
+    "o": [
+      "The file is hidden",
+      "The object is a regular file",
+      "The file is executable",
+      "The owner has no permissions"
+    ],
+    "a": 1,
+    "cat": "Permissions"
+  },
+  {
+    "q": "In Linux permissions, which permission value represents write permission?",
+    "o": [
+      "1",
+      "2",
+      "4",
+      "7"
+    ],
+    "a": 1,
+    "cat": "Permissions"
+  },
+  {
+    "q": "Which command changes the permissions of a file?",
+    "o": [
+      "chown",
+      "chmod",
+      "chgrp",
+      "perm"
+    ],
+    "a": 1,
+    "cat": "Permissions"
+  },
+  {
+    "q": "Which command changes the owner of a file?",
+    "o": [
+      "chmod",
+      "chgrp",
+      "chown",
+      "owner"
+    ],
+    "a": 2,
+    "cat": "Permissions"
+  },
+  {
+    "q": "What does chmod 755 script.sh normally give the owner?",
+    "o": [
+      "Read, write, and execute",
+      "Read only",
+      "Read and write only",
+      "Execute only"
+    ],
+    "a": 0,
+    "cat": "Permissions"
+  },
+  {
+    "q": "What does chmod 644 file.txt normally mean?",
+    "o": [
+      "Everyone can write to the file",
+      "Owner can read/write; group and others can read",
+      "Only the owner can read the file",
+      "Everyone can execute the file"
+    ],
+    "a": 1,
+    "cat": "Permissions"
+  },
+  {
+    "q": "Which directory normally contains system-wide configuration files?",
+    "o": [
+      "/var",
+      "/usr",
+      "/etc",
+      "/opt"
+    ],
+    "a": 2,
+    "cat": "Filesystem"
+  },
+  {
+    "q": "Which directory normally contains variable data such as logs?",
+    "o": [
+      "/tmp",
+      "/home",
+      "/etc",
+      "/var"
+    ],
+    "a": 3,
+    "cat": "Filesystem"
+  },
+  {
+    "q": "Which directory normally contains users' home directories?",
+    "o": [
+      "/home",
+      "/users",
+      "/usr/home",
+      "/user"
+    ],
+    "a": 0,
+    "cat": "Filesystem"
+  },
+  {
+    "q": "Which directory is commonly used for temporary files?",
+    "o": [
+      "/var/tmp-only",
+      "/tmp",
+      "/temporary",
+      "/cache"
+    ],
+    "a": 1,
+    "cat": "Filesystem"
+  },
+  {
+    "q": "Which command shows available disk space for mounted filesystems?",
+    "o": [
+      "du",
+      "disk",
+      "df",
+      "lsblk"
+    ],
+    "a": 2,
+    "cat": "Storage"
+  },
+  {
+    "q": "Which command shows the disk usage of files and directories?",
+    "o": [
+      "df",
+      "du",
+      "diskuse",
+      "usage"
+    ],
+    "a": 1,
+    "cat": "Storage"
+  },
+  {
+    "q": "Which command displays block devices such as disks and partitions?",
+    "o": [
+      "blklist",
+      "fdisk -l-only",
+      "mount",
+      "lsblk"
+    ],
+    "a": 3,
+    "cat": "Storage"
+  },
+  {
+    "q": "Which command is commonly used to mount a filesystem?",
+    "o": [
+      "mount",
+      "attach",
+      "fsconnect",
+      "diskmount"
+    ],
+    "a": 0,
+    "cat": "Storage"
+  },
+  {
+    "q": "Which command displays currently running processes in a snapshot?",
+    "o": [
+      "jobs",
+      "ps",
+      "process",
+      "running"
+    ],
+    "a": 1,
+    "cat": "Processes"
+  },
+  {
+    "q": "Which command provides a continuously updating view of running processes?",
+    "o": [
+      "ps -a",
+      "proc",
+      "top",
+      "watch-process"
+    ],
+    "a": 2,
+    "cat": "Processes"
+  },
+  {
+    "q": "Which command sends a signal to terminate a process using its PID?",
+    "o": [
+      "stop",
+      "terminate",
+      "end",
+      "kill"
+    ],
+    "a": 3,
+    "cat": "Processes"
+  },
+  {
+    "q": "Which command displays the process ID of a running process by name?",
+    "o": [
+      "pgrep",
+      "pidshow",
+      "processid",
+      "findpid"
+    ],
+    "a": 0,
+    "cat": "Processes"
+  },
+  {
+    "q": "Which command is commonly used to create a new Linux user?",
+    "o": [
+      "addaccount",
+      "useradd",
+      "newuser",
+      "mkuser"
+    ],
+    "a": 1,
+    "cat": "Users"
+  },
+  {
+    "q": "Which command changes a user's password?",
+    "o": [
+      "passwd",
+      "password",
+      "usermod-password",
+      "chpass"
+    ],
+    "a": 0,
+    "cat": "Users"
+  },
+  {
+    "q": "Which command displays information about the current user?",
+    "o": [
+      "whoami",
+      "currentuser",
+      "userinfo",
+      "iduser"
+    ],
+    "a": 0,
+    "cat": "Users"
+  },
+  {
+    "q": "Which command displays the groups that a user belongs to?",
+    "o": [
+      "groups",
+      "usergroups",
+      "group-list",
+      "members"
+    ],
+    "a": 0,
+    "cat": "Users"
+  },
+  {
+    "q": "Which command is commonly used to run a command with another user's privileges, often root?",
+    "o": [
+      "sudo",
+      "rootrun",
+      "priv",
+      "admin"
+    ],
+    "a": 0,
+    "cat": "Security"
+  },
+  {
+    "q": "Which file stores local user account information such as usernames and UIDs?",
+    "o": [
+      "/etc/groups",
+      "/etc/passwd",
+      "/etc/users",
+      "/etc/accounts"
+    ],
+    "a": 1,
+    "cat": "Users"
+  },
+  {
+    "q": "Which command shows IP addresses assigned to network interfaces?",
+    "o": [
+      "ip addr",
+      "ipconfig",
+      "netshow",
+      "ifshow"
+    ],
+    "a": 0,
+    "cat": "Networking"
+  },
+  {
+    "q": "Which command tests basic network reachability using ICMP?",
+    "o": [
+      "route",
+      "ping",
+      "connect",
+      "icmp-test"
+    ],
+    "a": 1,
+    "cat": "Networking"
+  },
+  {
+    "q": "Which command displays the system's routing table using the modern ip command?",
+    "o": [
+      "ip route",
+      "ip network",
+      "route-list",
+      "net route"
+    ],
+    "a": 0,
+    "cat": "Networking"
+  },
+  {
+    "q": "Which command is commonly used to query DNS information from a DNS server?",
+    "o": [
+      "dnscheck",
+      "dig",
+      "resolve",
+      "dnsinfo"
+    ],
+    "a": 1,
+    "cat": "Networking"
+  },
+  {
+    "q": "Which command shows the status of a systemd service?",
+    "o": [
+      "service-status",
+      "systemctl status",
+      "systemd show",
+      "systemctl check"
+    ],
+    "a": 1,
+    "cat": "Services"
+  },
+  {
+    "q": "Which command enables a systemd service to start automatically at boot?",
+    "o": [
+      "systemctl enable",
+      "systemctl boot",
+      "systemctl autostart",
+      "systemctl startup"
+    ],
+    "a": 0,
+    "cat": "Services"
+  },
+  {
+    "q": "Which command starts a stopped systemd service?",
+    "o": [
+      "systemctl start",
+      "systemctl run",
+      "systemctl begin",
+      "systemctl launch"
+    ],
+    "a": 0,
+    "cat": "Services"
+  },
+  {
+    "q": "Which command stops a running systemd service?",
+    "o": [
+      "systemctl halt",
+      "systemctl stop",
+      "systemctl kill",
+      "systemctl terminate"
+    ],
+    "a": 1,
+    "cat": "Services"
+  },
+  {
+    "q": "Which command restarts a systemd service?",
+    "o": [
+      "systemctl reload",
+      "systemctl restart",
+      "systemctl refresh",
+      "systemctl reboot"
+    ],
+    "a": 1,
+    "cat": "Services"
+  },
+  {
+    "q": "Which command searches for patterns in files using regular expressions?",
+    "o": [
+      "grep",
+      "find",
+      "search",
+      "locate"
+    ],
+    "a": 0,
+    "cat": "Text Processing"
+  },
+  {
+    "q": "Which command finds files and directories based on various criteria like name or size?",
+    "o": [
+      "grep",
+      "locate",
+      "find",
+      "searchfile"
+    ],
+    "a": 2,
+    "cat": "Files"
+  },
+  {
+    "q": "Which command updates the database used by the locate command?",
+    "o": [
+      "updatedb",
+      "refreshdb",
+      "finddb",
+      "makedb"
+    ],
+    "a": 0,
+    "cat": "Files"
+  },
+  {
+    "q": "Which command prints the first few lines of a file?",
+    "o": [
+      "tail",
+      "head",
+      "top",
+      "first"
+    ],
+    "a": 1,
+    "cat": "Text Processing"
+  },
+  {
+    "q": "Which command prints the last few lines of a file?",
+    "o": [
+      "head",
+      "bottom",
+      "tail",
+      "end"
+    ],
+    "a": 2,
+    "cat": "Text Processing"
+  },
+  {
+    "q": "Which command counts lines, words, and characters in a file?",
+    "o": [
+      "count",
+      "wc",
+      "lines",
+      "stats"
+    ],
+    "a": 1,
+    "cat": "Text Processing"
+  },
+  {
+    "q": "Which command sorts lines of text files?",
+    "o": [
+      "order",
+      "sort",
+      "arrange",
+      "group"
+    ],
+    "a": 1,
+    "cat": "Text Processing"
+  },
+  {
+    "q": "Which command filters adjacent matching lines from a sorted file?",
+    "o": [
+      "uniq",
+      "distinct",
+      "unique",
+      "filter"
+    ],
+    "a": 0,
+    "cat": "Text Processing"
+  },
+  {
+    "q": "Which command extracts specific columns or fields from text files?",
+    "o": [
+      "cut",
+      "extract",
+      "awk-only",
+      "split"
+    ],
+    "a": 0,
+    "cat": "Text Processing"
+  },
+  {
+    "q": "Which command translates or deletes characters from standard input?",
+    "o": [
+      "tr",
+      "trans",
+      "convert",
+      "replace"
+    ],
+    "a": 0,
+    "cat": "Text Processing"
+  },
+  {
+    "q": "Which command compresses files using Lempel-Ziv coding (gzip)?",
+    "o": [
+      "zip",
+      "gzip",
+      "compress",
+      "tar-gz"
+    ],
+    "a": 1,
+    "cat": "Files"
+  },
+  {
+    "q": "Which command decompresses a .gz file?",
+    "o": [
+      "gunzip",
+      "ungzip",
+      "decompress",
+      "extract-gz"
+    ],
+    "a": 0,
+    "cat": "Files"
+  },
+  {
+    "q": "Which command creates tape archive files (.tar)?",
+    "o": [
+      "archive",
+      "tar",
+      "pack",
+      "bundle"
+    ],
+    "a": 1,
+    "cat": "Files"
+  },
+  {
+    "q": "Which package manager is traditionally used on Debian and Ubuntu systems?",
+    "o": [
+      "rpm",
+      "yum",
+      "apt",
+      "pacman"
+    ],
+    "a": 2,
+    "cat": "Package Management"
+  },
+  {
+    "q": "Which command updates the local package list on Ubuntu/Debian?",
+    "o": [
+      "apt update",
+      "apt upgrade",
+      "apt refresh",
+      "apt sync"
+    ],
+    "a": 0,
+    "cat": "Package Management"
+  },
+  {
+    "q": "Which command installs a package on Debian/Ubuntu systems?",
+    "o": [
+      "apt get",
+      "apt install",
+      "apt add",
+      "apt put"
+    ],
+    "a": 1,
+    "cat": "Package Management"
+  },
+  {
+    "q": "Which package manager is traditionally used on Red Hat and CentOS systems?",
+    "o": [
+      "apt",
+      "dpkg",
+      "yum",
+      "pacman"
+    ],
+    "a": 2,
+    "cat": "Package Management"
+  },
+  {
+    "q": "Which command displays environment variables?",
+    "o": [
+      "env",
+      "printenv",
+      "vars",
+      "showenv"
+    ],
+    "a": 1,
+    "cat": "Environment"
+  },
+  {
+    "q": "How do you reference the value of an environment variable named USER in bash?",
+    "o": [
+      "$USER",
+      "%USER%",
+      "#USER",
+      "&USER"
+    ],
+    "a": 0,
+    "cat": "Environment"
+  },
+  {
+    "q": "Which command sets a temporary environment variable in the current shell session?",
+    "o": [
+      "set",
+      "export",
+      "variable",
+      "assign"
+    ],
+    "a": 1,
+    "cat": "Environment"
+  },
+  {
+    "q": "Which shell is the default interactive shell on most modern Linux distributions?",
+    "o": [
+      "sh",
+      "csh",
+      "ksh",
+      "bash"
+    ],
+    "a": 3,
+    "cat": "Shell Scripting"
+  },
+  {
+    "q": "What symbol starts a comment line in a bash shell script?",
+    "o": [
+      "//",
+      "#",
+      "/*",
+      "--"
+    ],
+    "a": 1,
+    "cat": "Shell Scripting"
+  },
+  {
+    "q": "Which command displays the history of previously executed shell commands?",
+    "o": [
+      "history",
+      "past",
+      "log",
+      "cmds"
+    ],
+    "a": 0,
+    "cat": "Shell Scripting"
+  },
+  {
+    "q": "Which symbol is used to redirect standard output to a file, overwriting it?",
+    "o": [
+      ">",
+      ">>",
+      "<",
+      "|"
+    ],
+    "a": 0,
+    "cat": "Shell Scripting"
+  },
+  {
+    "q": "Which symbol is used to redirect standard output to a file, appending to it?",
+    "o": [
+      ">",
+      ">>",
+      "<",
+      "|"
+    ],
+    "a": 1,
+    "cat": "Shell Scripting"
+  },
+  {
+    "q": "Which symbol is used to pipe the output of one command as input to another?",
+    "o": [
+      "&",
+      ">",
+      "|",
+      "$"
+    ],
+    "a": 2,
+    "cat": "Shell Scripting"
+  },
+  {
+    "q": "Which command displays the hostname of the system?",
+    "o": [
+      "hostname",
+      "name",
+      "host",
+      "sysname"
+    ],
+    "a": 0,
+    "cat": "Networking"
+  },
+  {
+    "q": "Which command shows open network connections and listening ports (net-tools/ss)?",
+    "o": [
+      "netstat",
+      "ss",
+      "ports",
+      "sockets"
+    ],
+    "a": 1,
+    "cat": "Networking"
+  },
+  {
+    "q": "Which command securely copies files between hosts over SSH?",
+    "o": [
+      "ftp",
+      "scp",
+      "cp-remote",
+      "sftp-copy"
+    ],
+    "a": 1,
+    "cat": "Networking"
+  },
+  {
+    "q": "Which command establishes a secure shell connection to a remote server?",
+    "o": [
+      "telnet",
+      "ssh",
+      "rlogin",
+      "remsh"
+    ],
+    "a": 1,
+    "cat": "Networking"
+  },
+  {
+    "q": "Which user account always has full administrative privileges in Linux?",
+    "o": [
+      "admin",
+      "root",
+      "superuser",
+      "system"
+    ],
+    "a": 1,
+    "cat": "Security"
+  },
+  {
+    "q": "What is the user ID (UID) of the root user by default?",
+    "o": [
+      "0",
+      "1",
+      "1000",
+      "500"
+    ],
+    "a": 0,
+    "cat": "Security"
+  },
+  {
+    "q": "Which command switches the current user session to another user account?",
+    "o": [
+      "switch",
+      "su",
+      "changeuser",
+      "userctl"
+    ],
+    "a": 1,
+    "cat": "Users"
+  },
+  {
+    "q": "Which command displays kernel and system information?",
+    "o": [
+      "sysinfo",
+      "uname",
+      "kernel",
+      "os-release"
+    ],
+    "a": 1,
+    "cat": "Basic Commands"
+  }
+]

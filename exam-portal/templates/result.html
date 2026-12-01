@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exam Result</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+
+    <style>
+        .review-section {
+            margin-top: 30px;
+        }
+
+        .review-item {
+            background: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .review-item.correct {
+            border-left: 6px solid #198754;
+        }
+
+        .review-item.incorrect {
+            border-left: 6px solid #dc3545;
+        }
+
+        .question-number {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .question-text {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .answer-row {
+            padding: 10px;
+            margin-top: 8px;
+            border-radius: 6px;
+        }
+
+        .your-answer {
+            background: #f8f9fa;
+        }
+
+        .correct-answer {
+            background: #e8f5e9;
+        }
+
+        .incorrect-answer {
+            background: #ffebee;
+        }
+
+        .status {
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .status.correct {
+            color: #198754;
+        }
+
+        .status.incorrect {
+            color: #dc3545;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Exam Result</h1>
+
+    <div class="result-summary">
+
+        <h2>{{ result.exam }}</h2>
+
+        <p>
+            <strong>Candidate:</strong>
+            {{ result.candidate }}
+        </p>
+
+        <p>
+            <strong>Exam ID:</strong>
+            {{ result.exam_id }}
+        </p>
+
+        <p>
+            <strong>Score:</strong>
+            {{ result.correct }} / {{ result.total }}
+        </p>
+
+        <p>
+            <strong>Percentage:</strong>
+            {{ result.percentage }}%
+        </p>
+
+        <p>
+            <strong>Result:</strong>
+            {{ result.result }}
+        </p>
+
+    </div>
+
+
+    <div class="review-section">
+
+        <h2>Question Review</h2>
+
+        {% for item in review %}
+
+            <div class="review-item
+                {% if item.is_correct %}
+                    correct
+                {% else %}
+                    incorrect
+                {% endif %}
+            ">
+
+                <div class="question-number">
+                    Question {{ item.number }}
+                </div>
+
+                <div class="question-text">
+                    {{ item.question }}
+                </div>
+
+                {% if item.is_correct %}
+
+                    <div class="status correct">
+                        ✓ Correct
+                    </div>
+
+                {% else %}
+
+                    <div class="status incorrect">
+                        ✗ Incorrect
+                    </div>
+
+                {% endif %}
+
+                <div class="answer-row
+                    {% if item.is_correct %}
+                        correct-answer
+                    {% else %}
+                        incorrect-answer
+                    {% endif %}
+                ">
+                    <strong>Your answer:</strong>
+                    {{ item.selected_answer }}
+                </div>
+
+                <div class="answer-row correct-answer">
+                    <strong>Correct answer:</strong>
+                    {{ item.correct_answer }}
+                </div>
+
+            </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+services:
+  exam-portal:
+    build: .
+    container_name: docker-exam-portal
+    network_mode: "host"
+    volumes:
+      - exam-data:/app/data
+    environment:
+      SECRET_KEY: "CHANGE-ME-to-a-long-random-secret"
+      TZ: "Asia/Yangon"
+    restart: unless-stopped
+
+volumes:
+  exam-data:

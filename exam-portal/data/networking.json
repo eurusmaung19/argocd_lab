@@ -1,0 +1,442 @@
+[
+  {
+    "q": "Which protocol translates domain names to IP addresses?",
+    "o": [
+      "DHCP",
+      "DNS",
+      "ARP",
+      "ICMP"
+    ],
+    "a": 1,
+    "cat": "DNS"
+  },
+  {
+    "q": "Which protocol automatically provides IP configuration to clients?",
+    "o": [
+      "DNS",
+      "DHCP",
+      "FTP",
+      "SSH"
+    ],
+    "a": 1,
+    "cat": "DHCP"
+  },
+  {
+    "q": "Which OSI layer handles IP routing?",
+    "o": [
+      "Layer 2",
+      "Layer 3",
+      "Layer 4",
+      "Layer 7"
+    ],
+    "a": 1,
+    "cat": "OSI"
+  },
+  {
+    "q": "Which protocol is connection-oriented?",
+    "o": [
+      "UDP",
+      "TCP",
+      "ICMP",
+      "ARP"
+    ],
+    "a": 0,
+    "cat": "TCP"
+  },
+  {
+    "q": "Which protocol is connectionless?",
+    "o": [
+      "TCP",
+      "UDP",
+      "SSH",
+      "TLS"
+    ],
+    "a": 1,
+    "cat": "UDP"
+  },
+  {
+    "q": "What is the default port for HTTPS?",
+    "o": [
+      "80",
+      "22",
+      "443",
+      "53"
+    ],
+    "a": 2,
+    "cat": "Ports"
+  },
+  {
+    "q": "What is the default port for SSH?",
+    "o": [
+      "21",
+      "22",
+      "23",
+      "25"
+    ],
+    "a": 1,
+    "cat": "Ports"
+  },
+  {
+    "q": "What is the default port for DNS?",
+    "o": [
+      "53",
+      "67",
+      "110",
+      "443"
+    ],
+    "a": 0,
+    "cat": "Ports"
+  },
+  {
+    "q": "What is the default port for HTTP?",
+    "o": [
+      "20",
+      "53",
+      "80",
+      "8080"
+    ],
+    "a": 2,
+    "cat": "Ports"
+  },
+  {
+    "q": "Which device primarily forwards frames using MAC addresses?",
+    "o": [
+      "Router",
+      "Switch",
+      "DNS server",
+      "Firewall"
+    ],
+    "a": 1,
+    "cat": "Switching"
+  },
+  {
+    "q": "Which device primarily forwards packets between IP networks?",
+    "o": [
+      "Hub",
+      "Switch",
+      "Router",
+      "Repeater"
+    ],
+    "a": 2,
+    "cat": "Routing"
+  },
+  {
+    "q": "What does ARP resolve on IPv4 LANs?",
+    "o": [
+      "IP address to MAC address",
+      "MAC to DNS name",
+      "Port to process",
+      "Hostname to TCP port"
+    ],
+    "a": 0,
+    "cat": "ARP"
+  },
+  {
+    "q": "What is a MAC address?",
+    "o": [
+      "A Layer 2 hardware/interface address",
+      "An IP subnet",
+      "A DNS record",
+      "A TCP port"
+    ],
+    "a": 0,
+    "cat": "Ethernet"
+  },
+  {
+    "q": "What is 127.0.0.1?",
+    "o": [
+      "Loopback address",
+      "Default gateway",
+      "Broadcast address",
+      "Multicast DNS"
+    ],
+    "a": 0,
+    "cat": "IPv4"
+  },
+  {
+    "q": "Which IPv4 address is private?",
+    "o": [
+      "8.8.8.8",
+      "172.20.10.5",
+      "1.1.1.1",
+      "203.0.113.5"
+    ],
+    "a": 1,
+    "cat": "IPv4"
+  },
+  {
+    "q": "Which subnet mask corresponds to /24?",
+    "o": [
+      "255.255.0.0",
+      "255.255.255.0",
+      "255.0.0.0",
+      "255.255.255.252"
+    ],
+    "a": 1,
+    "cat": "Subnetting"
+  },
+  {
+    "q": "How many usable IPv4 hosts are normally in a /24 subnet?",
+    "o": [
+      "254",
+      "256",
+      "252",
+      "128"
+    ],
+    "a": 0,
+    "cat": "Subnetting"
+  },
+  {
+    "q": "How many usable IPv4 hosts are normally in a /26 subnet?",
+    "o": [
+      "62",
+      "64",
+      "30",
+      "126"
+    ],
+    "a": 0,
+    "cat": "Subnetting"
+  },
+  {
+    "q": "What is the purpose of a default gateway?",
+    "o": [
+      "Route traffic to destinations outside the local subnet",
+      "Assign DNS names",
+      "Translate MAC addresses",
+      "Block all traffic"
+    ],
+    "a": 0,
+    "cat": "Routing"
+  },
+  {
+    "q": "Which command commonly tests reachability using ICMP echo?",
+    "o": [
+      "ping",
+      "route",
+      "dig",
+      "arp"
+    ],
+    "a": 0,
+    "cat": "Troubleshooting"
+  },
+  {
+    "q": "Which tool shows the path through routers to a destination?",
+    "o": [
+      "traceroute",
+      "netcat",
+      "dig",
+      "whois"
+    ],
+    "a": 0,
+    "cat": "Troubleshooting"
+  },
+  {
+    "q": "What does CIDR /16 represent?",
+    "o": [
+      "16 network-prefix bits",
+      "16 host bits",
+      "16 subnets always",
+      "16 bytes"
+    ],
+    "a": 0,
+    "cat": "Subnetting"
+  },
+  {
+    "q": "Which protocol is commonly used to securely browse websites?",
+    "o": [
+      "HTTPS",
+      "TFTP",
+      "Telnet",
+      "SNMP"
+    ],
+    "a": 0,
+    "cat": "Protocols"
+  },
+  {
+    "q": "Why is Telnet generally avoided for administration?",
+    "o": [
+      "It sends data without encryption",
+      "It cannot use TCP",
+      "It requires DNS",
+      "It only works on IPv6"
+    ],
+    "a": 0,
+    "cat": "Security"
+  },
+  {
+    "q": "Which protocol is used for secure remote administration?",
+    "o": [
+      "SSH",
+      "FTP",
+      "HTTP",
+      "TFTP"
+    ],
+    "a": 0,
+    "cat": "Security"
+  },
+  {
+    "q": "What does NAT commonly do?",
+    "o": [
+      "Translates between address spaces, often private and public IPs",
+      "Encrypts DNS",
+      "Assigns MAC addresses",
+      "Replaces switches"
+    ],
+    "a": 0,
+    "cat": "NAT"
+  },
+  {
+    "q": "What does PAT commonly use to distinguish multiple sessions?",
+    "o": [
+      "TCP/UDP port numbers",
+      "MAC vendor IDs",
+      "DNS zones",
+      "Subnet masks only"
+    ],
+    "a": 0,
+    "cat": "NAT"
+  },
+  {
+    "q": "Which record maps a hostname to an IPv4 address?",
+    "o": [
+      "A",
+      "AAAA",
+      "MX",
+      "PTR"
+    ],
+    "a": 0,
+    "cat": "DNS"
+  },
+  {
+    "q": "Which DNS record maps a hostname to an IPv6 address?",
+    "o": [
+      "A",
+      "AAAA",
+      "MX",
+      "CNAME"
+    ],
+    "a": 1,
+    "cat": "DNS"
+  },
+  {
+    "q": "Which DNS record is used for mail routing?",
+    "o": [
+      "MX",
+      "A",
+      "PTR",
+      "TXT"
+    ],
+    "a": 0,
+    "cat": "DNS"
+  },
+  {
+    "q": "Which DNS record creates an alias?",
+    "o": [
+      "CNAME",
+      "MX",
+      "PTR",
+      "SOA-only"
+    ],
+    "a": 0,
+    "cat": "DNS"
+  },
+  {
+    "q": "Which protocol is used by switches to avoid Layer 2 loops?",
+    "o": [
+      "STP",
+      "BGP",
+      "FTP",
+      "DHCP"
+    ],
+    "a": 0,
+    "cat": "Switching"
+  },
+  {
+    "q": "What is a VLAN?",
+    "o": [
+      "A logical Layer 2 broadcast domain",
+      "A routing protocol",
+      "A DNS server",
+      "A physical cable standard"
+    ],
+    "a": 0,
+    "cat": "Switching"
+  },
+  {
+    "q": "What does a trunk port commonly carry?",
+    "o": [
+      "Multiple VLANs",
+      "Only one host IP",
+      "Only management traffic",
+      "Only wireless traffic"
+    ],
+    "a": 0,
+    "cat": "VLAN"
+  },
+  {
+    "q": "What is the purpose of a firewall?",
+    "o": [
+      "Control traffic according to security rules",
+      "Assign IP addresses automatically",
+      "Resolve hostnames",
+      "Replace DNS"
+    ],
+    "a": 0,
+    "cat": "Security"
+  },
+  {
+    "q": "Which protocol is commonly used to monitor network devices?",
+    "o": [
+      "SNMP",
+      "SMTP",
+      "SFTP",
+      "NTP"
+    ],
+    "a": 0,
+    "cat": "Management"
+  },
+  {
+    "q": "Which protocol synchronizes clocks over a network?",
+    "o": [
+      "NTP",
+      "FTP",
+      "ARP",
+      "IMAP"
+    ],
+    "a": 0,
+    "cat": "Services"
+  },
+  {
+    "q": "Which range is link-local IPv4?",
+    "o": [
+      "169.254.0.0/16",
+      "10.0.0.0/8",
+      "127.0.0.0/8",
+      "224.0.0.0/4"
+    ],
+    "a": 0,
+    "cat": "IPv4"
+  },
+  {
+    "q": "What does a 0.0.0.0/0 route represent?",
+    "o": [
+      "The default route",
+      "Loopback",
+      "Multicast",
+      "Broadcast"
+    ],
+    "a": 0,
+    "cat": "Routing"
+  },
+  {
+    "q": "Which transport protocol is usually preferred for low-latency streaming where some loss is acceptable?",
+    "o": [
+      "UDP",
+      "TCP",
+      "ARP",
+      "ICMP"
+    ],
+    "a": 0,
+    "cat": "TCP/UDP"
+  }
+]

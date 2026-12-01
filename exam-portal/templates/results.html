@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="results-head">
+  <div>
+    <h1>Exam Results</h1>
+    <p>All completed exams are stored locally on this server.</p>
+  </div>
+
+{% if results %}
+
+  <form
+    method="post"
+    action="{{ url_for('clear_results') }}"
+    onsubmit="return confirm('Clear ALL results? This cannot be undone.');"
+  >
+    <button class="danger" type="submit">
+      Clear All Results
+    </button>
+  </form>
+  {% endif %}
+</div>
+
+{% if results %}
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Candidate</th>
+        <th>Exam</th>
+        <th>Level</th>
+        <th>Score</th>
+        <th>Percentage</th>
+        <th>Result</th>
+        <th>Exam ID</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+<tbody>
+  {% for r in results %}
+  <tr>
+    <td>{{ r.submitted_at }}</td>
+
+    <td>{{ r.candidate }}</td>
+
+    <td>{{ r.exam }}</td>
+
+    <td>{{ r.level }}</td>
+
+    <td>
+      {{ r.correct }}/{{ r.total }}
+    </td>
+
+    <td>
+      {{ r.percentage }}%
+    </td>
+
+    <td>
+      <span class="badge {{ r.result|lower }}">
+        {{ r.result }}
+      </span>
+    </td>
+
+    <td>
+      <a href="{{ url_for('result_detail', exam_id=r.exam_id) }}">
+        {{ r.exam_id }}
+      </a>
+    </td>
+
+    <td>
+      <form
+        method="post"
+        action="{{ url_for('delete_result', exam_id=r.exam_id) }}"
+        onsubmit="return confirm('Delete this exam result for {{ r.candidate }}?');"
+      >
+        <button class="danger" type="submit">
+          Delete
+        </button>
+      </form>
+    </td>
+  </tr>
+  {% endfor %}
+</tbody>
+
+  </table>
+</div>
+
+{% else %}
+
+<div class="empty">
+  <h2>No results yet</h2>
+
+  <p>
+    Completed exams will appear here.
+  </p>
+
+  <a class="primary button-link" href="/">
+    Start an Exam
+  </a>
+</div>
+
+{% endif %}
+
+{% endblock %}
+
