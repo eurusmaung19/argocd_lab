@@ -56,13 +56,13 @@ jobs:
         run: |
           sed -i \
             "s|image: eurusmaung/exam-portal-v2:.*|image: eurusmaung/exam-portal-v2:${IMAGE_TAG}|" \
-            deployment.yaml
+            exam-portal/deployment.yaml
 
           echo "Updated image:"
-          grep "image:" deployment.yaml
+          grep "image:" exam-portal/deployment.yaml
 
       # 6. Commit and push updated manifest
-      - name: Push updated manifest to GitHub
+      - name: Push updated manifest to Github
         run: |
           git config user.name "github-actions[bot]"
           git config user.email \
