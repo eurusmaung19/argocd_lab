@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: exam-portal
-          image: eurusmaung/exam-portal-v2:abaeb62736bac75f2afd5cbf91fb3e91e809e356
+          image: eurusmaung/exam-portal-v2:a50f67cd973ede010e0b6a7038cbadf3409dbdf8
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
