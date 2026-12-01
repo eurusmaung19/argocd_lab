@@ -1,13 +1,13 @@
+
 name: Build, Push, and Update GitOps Manifest
 
-on:
+"on":
   push:
     branches:
       - main
-    # Do not run another build when only the
-    # GitOps manifest is updated by this workflow.
+    # Do not run this workflow when the GitOps manifest is updated by this workflow.
     paths-ignore:
-      - "deployment.yaml"
+      - "exam-portal/deployment.yaml"
 
 permissions:
   contents: write
